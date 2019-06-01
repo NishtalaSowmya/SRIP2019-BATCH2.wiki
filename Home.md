@@ -12,7 +12,7 @@
 **Issues/ Challenges** : Did not attend boot camp. So, took more time in studying the boot camp material provided. Struggled with the theory and computational concepts of Quantum Chemistry. I found it hard to calculate the z-matrix of the molecules (from my experiment), but got the solution. No technical problems till now.
 
 
-**Targets Achieved **: I managed complete the study part.
+**Targets Achieved**: I managed complete the study part.
 
 
 **Technical Learnings** : Working on GitHub platform.
